@@ -1,10 +1,10 @@
 <div align="center">
 
-# 汪炜翔 · 小汪
+# 许老六
 
 **一个还在迭代中的产品**
 
-大三在读 · 成都大学 软件工程 2028 届 · 找 AI 产品 / TPM 实习
+大三在读 · 找 AI 产品 / TPM 实习
 
 [![作品集](https://img.shields.io/badge/Portfolio-060709.xyz-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz)
 [![邮箱](https://img.shields.io/badge/Email-ilovestmjq@gmail.com-2B3A4D?style=for-the-badge&labelColor=5B83B8)](mailto:ilovestmjq@gmail.com)
@@ -18,8 +18,7 @@
 
 | | |
 |---|---|
-| **品名** | 汪炜翔（小汪） |
-| **产地** | 成都 · 成都大学软件工程 2028 届 |
+| **品名** | 许老六（网名） |
 | **当前状态** | 大三在读 · 找 AI 产品 / TPM 实习 |
 | **供电方式** | 咖啡因 + 深夜灵感，白天需要回充 |
 | **擅长** | 把一个想法，从「有点意思」推到「能用」 |
@@ -33,7 +32,7 @@
 
 | 作品 | 是什么 | 做到哪了 |
 |---|---|---|
-| **[MolePlan 分子计划](https://060709.xyz/moleplan)** | 大学生 AI 规划陪伴 App | 两轮迭代 · 250+ 用户 · C4 AIGC 创新赛西南赛区二等奖 |
+| **[MolePlan 分子计划](https://060709.xyz/moleplan)** | 大学生 AI 规划陪伴 App | 两轮迭代 · 250+ 用户 · C4 AIGC 创新赛二等奖 |
 | **[ThinkCanvas](https://060709.xyz/thinkcanvas)** | 口袋里的可视化 AI 教师，边讲边画 | 3 天做出 MVP |
 | **[学图 StudyMap](https://github.com/ilovemajiaqi/StudyMap)** | 本地优先的 AI 学习工作台 | v0.8.3 · 自己写、自己用 |
 
@@ -43,9 +42,8 @@
 
 ## 📜 CHANGELOG
 
-- **2024.09** 入学成都大学软件工程 —— 从「会用电脑」升级成「想让电脑替我干活」
 - **2026.07** ThinkCanvas 3 天出 MVP —— 第一次相信「想到就能做出来」
-- **2026.08 → 11** MolePlan 两轮迭代、250+ 用户、C4 AIGC 创新赛西南赛区二等奖
+- **2026.08 → 11** MolePlan 两轮迭代、250+ 用户、C4 AIGC 创新赛二等奖
 - **2026.12** StudyMap 学图上 v0.8.3 —— 一个自己每天都在用的学习工具
 - **next** 找一段 AI 产品 / TPM 实习，把「做产品」从爱好变成职业
 

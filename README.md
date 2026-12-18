@@ -4,13 +4,15 @@
 
 **一个还在迭代中的产品**
 
-大三在读 · 找 AI 产品 / TPM 实习
+<sub>大三在读 · 找 AI 产品 / TPM 实习</sub>
 
 [![作品集](https://img.shields.io/badge/Portfolio-060709.xyz-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz)
 [![邮箱](https://img.shields.io/badge/Email-ilovestmjq@gmail.com-2B3A4D?style=for-the-badge&labelColor=5B83B8)](mailto:ilovestmjq@gmail.com)
 [![简历](https://img.shields.io/badge/Resume-PDF-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz/resume/resume.pdf)
 
 </div>
+
+> 想到什么，就把它做出来。
 
 ---
 
@@ -40,21 +42,25 @@
 
 ---
 
-## 📜 CHANGELOG
+<details>
+<summary><b>📜 CHANGELOG（点开）</b></summary>
 
 - **2026.07** ThinkCanvas 3 天出 MVP —— 第一次相信「想到就能做出来」
 - **2026.08 → 11** MolePlan 两轮迭代、250+ 用户、C4 AIGC 创新赛二等奖
 - **2026.12** StudyMap 学图上 v0.8.3 —— 一个自己每天都在用的学习工具
 - **next** 找一段 AI 产品 / TPM 实习，把「做产品」从爱好变成职业
 
----
+</details>
 
-## 🧩 关于我的一些事实
+<details>
+<summary><b>🧩 关于我的一些事实（点开）</b></summary>
 
 - 看到好产品会手痒：先注册、再截图、最后写一篇拆解
 - PRD 卡住了就去写代码，代码卡住了就回来改 PRD
 - 相信「想到什么，就把它做出来」—— 这句话就写在我的首页
 - 睡觉前最后一件事和起床后第一件事，都是打开自己的作品看有没有 bug
+
+</details>
 
 ---
 

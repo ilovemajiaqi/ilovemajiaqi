@@ -7,7 +7,7 @@
 <sub>大三在读 · 找 AI 产品 / TPM 实习 · 大三下可到岗</sub>
 
 [![作品集](https://img.shields.io/badge/Portfolio-060709.xyz-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz)
-[![邮箱](https://img.shields.io/badge/Email-ilovestmjq@gmail.com-2B3A4D?style=for-the-badge&labelColor=5B83B8)](mailto:ilovestmjq@gmail.com)
+[![邮箱](https://img.shields.io/badge/Email-xulaoliu2006@163.com-2B3A4D?style=for-the-badge&labelColor=5B83B8)](mailto:xulaoliu2006@163.com)
 [![简历](https://img.shields.io/badge/Resume-PDF-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz/resume/resume.pdf)
 
 </div>

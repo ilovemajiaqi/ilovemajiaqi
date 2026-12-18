@@ -4,7 +4,7 @@
 
 **一个还在迭代中的产品**
 
-<sub>大三在读 · 找 AI 产品 / TPM 实习</sub>
+<sub>大三在读 · 找 AI 产品 / TPM 实习 · 大三下可到岗</sub>
 
 [![作品集](https://img.shields.io/badge/Portfolio-060709.xyz-2B3A4D?style=for-the-badge&labelColor=5B83B8)](https://060709.xyz)
 [![邮箱](https://img.shields.io/badge/Email-ilovestmjq@gmail.com-2B3A4D?style=for-the-badge&labelColor=5B83B8)](mailto:ilovestmjq@gmail.com)
@@ -16,15 +16,12 @@
 
 ---
 
-## 📦 使用说明书
+## 🧭 现在
 
-| | |
-|---|---|
-| **品名** | 许老六（网名） |
-| **当前状态** | 大三在读 · 找 AI 产品 / TPM 实习 |
-| **供电方式** | 咖啡因 + 深夜灵感，白天需要回充 |
-| **擅长** | 把一个想法，从「有点意思」推到「能用」 |
-| **已知缺陷** | 想法比时间多；开新坑比填旧坑快 |
+- 🔭 **在做**：[学图 StudyMap](https://060709.xyz/studymap) v0.8.3 —— 本地优先的 AI 学习工作台
+- 🌱 **在补**：产品基本功（需求分析 / 指标 / 评测）+ AI 技术理解
+- 🎯 **在找**：AI 产品 / 技术产品经理实习，大三下可全职到岗
+- ☕ **节奏**：工作日赶进度 · 周六爆肝 · 周日给脑子做 GC
 
 ---
 
@@ -39,6 +36,17 @@
 | **[学图 StudyMap](https://060709.xyz/studymap)** | 本地优先的 AI 学习工作台 | v0.8.3 · 自己写、自己用 |
 
 > 拆竞品是我最快的学习方式：[豆包](https://060709.xyz/teardown-doubao) · [网易七鱼](https://060709.xyz/teardown-qiyu) · MolePlan 竞品分析
+
+---
+
+## 📦 使用说明书
+
+| | |
+|---|---|
+| **品名** | 许老六（网名） |
+| **擅长** | 把一个想法，从「有点意思」推到「能用」 |
+| **供电方式** | 咖啡因 + 深夜灵感，白天需要回充 |
+| **已知缺陷** | 想法比时间多；开新坑比填旧坑快 |
 
 ---
 

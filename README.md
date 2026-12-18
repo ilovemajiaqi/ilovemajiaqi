@@ -36,7 +36,7 @@
 |---|---|---|
 | **[MolePlan 分子计划](https://060709.xyz/moleplan)** | 大学生 AI 规划陪伴 App | 两轮迭代 · 250+ 用户 · C4 AIGC 创新赛二等奖 |
 | **[ThinkCanvas](https://060709.xyz/thinkcanvas)** | 口袋里的可视化 AI 教师，边讲边画 | 3 天做出 MVP |
-| **[学图 StudyMap](https://github.com/ilovemajiaqi/StudyMap)** | 本地优先的 AI 学习工作台 | v0.8.3 · 自己写、自己用 |
+| **[学图 StudyMap](https://060709.xyz/studymap)** | 本地优先的 AI 学习工作台 | v0.8.3 · 自己写、自己用 |
 
 > 拆竞品是我最快的学习方式：[豆包](https://060709.xyz/teardown-doubao) · [网易七鱼](https://060709.xyz/teardown-qiyu) · MolePlan 竞品分析
 
